@@ -1,0 +1,12 @@
+{"id":"FAQ01","question":"商品支持无理由退货吗？","expected_terms":["7 天","二次销售"]}
+{"id":"FAQ02","question":"质量问题退货，运费谁承担？","expected_terms":["质量问题","商家承担"]}
+{"id":"FAQ03","question":"电池保修期是多久？","expected_terms":["电池保修 6 个月"]}
+{"id":"FAQ04","question":"如何申请售后？","expected_terms":["申请售后","24 小时"]}
+{"id":"FAQ05","question":"商家收到换货商品后多久重新发出？","expected_terms":["2 个工作日","换货"]}
+{"id":"FAQ06","question":"发票怎么开具？","expected_terms":["电子普通发票","48 小时"]}
+{"id":"FAQ07","question":"手机屏幕摔碎可以保修吗？","expected_terms":["人为损坏","付费维修"]}
+{"id":"FAQ08","question":"耳机可以戴着洗澡吗？","expected_terms":["IPX4","洗澡"]}
+{"id":"FAQ09","question":"智能家居设备支持5GHz联网吗？","expected_terms":["2.4GHz","5GHz"]}
+{"id":"FAQ10","question":"订单可以修改收货地址吗？","expected_terms":["待发货","快递拦截"]}
+{"id":"FAQ11","question":"支持货到付款吗？","expected_terms":["在线支付","货到付款"]}
+{"id":"FAQ12","question":"价保政策是怎样的？","expected_terms":["15 天","差价补偿"]}
